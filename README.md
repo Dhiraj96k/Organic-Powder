@@ -150,24 +150,6 @@ npm run preview
 
 ---
 
-## 📋 Backend & Database Requirements
-
-This repository is currently a **frontend-only prototype**. A complete backend & database specification (covering all **21** page/section entries, **33** REST endpoints with sample JSON, **17** normalized tables, Admin Panel CRUD, User/Cart/Order/Payment workflows, hardcoded data mapping, and **13** pending clarification decisions) has been prepared in:
-
-- `../Organic_Powers_Backend_API_Database_Requirements.xlsx`
-
-### Planned Integration Roadmap
-
-- [ ] Finalize backend stack, database, auth method, payment gateway, and currency
-- [ ] Replace `PRODUCTS`, `getPackOptions`, and `TESTIMONIALS` with live API endpoints
-- [ ] Persist guest & authenticated shopping carts server-side
-- [ ] Connect Login / Register / Orders modals to real auth and order tracking APIs
-- [ ] Integrate checkout, payment gateway webhooks, and server-side totals/inventory
-- [ ] Connect `#contact` form to persistent enquiries + transactional email notifications
-- [ ] Add Admin Panel for catalog, orders, reviews, enquiries, media uploads, and legal pages
-
----
-
 ## 📄 License / Notice
 
 Interactive frontend prototype for **Organic Powers** with placeholder product details, sample reviews, and demo order/enquiry confirmations. Replace placeholder contact details (`hello@organicpowers.store`, `418 Botanical Way, Portland, OR`), legal text, and sample nutrition data before production launch.
